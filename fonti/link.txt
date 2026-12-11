@@ -1,0 +1,22 @@
+# Modello Personas
+
+https://designers.italia.it/files/resources/risorse-per-progettare/comprendere/esperienza-utente/definisci-le-personas/DI-Modello-Personas.pdf
+
+https://docs.italia.it/italia/designers-italia/manuale-operativo-design-docs/it/versione-corrente/doc/design-research/personas.html
+
+https://www.popupmag.it/modello-personas/
+
+# Data Visualization
+
+https://flourish.studio/ - piattaforma web di **data visualization**
+
+https://flowingdata.com/ - uno dei blog e siti web più famosi e autorevoli al mondo dedicati al **data storytelling**, alla **data visualization** e alla **statistica applicata**.
+
+https://informationisbeautiful.net/ - uno dei portali più famosi e influenti al mondo dedicato alla **data visualization**, al **design dell'informazione** e all'**infografica d'autore**.
+
+https://unece.github.io/GSBPM-5.2/ - documentazione ufficiale del **GSBPM (Generic Statistical Business Process Model) - Versione 5.2**, pubblicata dall'**UNECE** (Commissione Economica per l'Europa delle Nazioni Unite). Il GSBPM è lo standard internazionale di riferimento per gli Istituti Nazionali di Statistica (come l'ISTAT in Italia, Eurostat a livello europeo, ecc.).
+
+https://data.europa.eu/en/publications/datastories
+
+https://observablehq.com/@d3/gallery
+
